@@ -43,5 +43,5 @@
 ---
 
 ### 📫 Contact
-- LinkedIn: (add link)
-- Email: (add email)
+- Email: kunwalsindhi405@gmail.com
+- Email: kunwal.sindhi@outlook.com
